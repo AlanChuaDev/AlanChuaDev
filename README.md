@@ -54,7 +54,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlanChuaDev&exclude_repo=NetMirror&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6F1FF" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlanChuaDev&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6F1FF" alt="Top languages" />
 
 <br/>
 
