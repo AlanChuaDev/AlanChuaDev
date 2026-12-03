@@ -50,6 +50,14 @@
 
 > More projects loading... ⏳
 
+<div align="center">
+
+<a href="https://github.com/AlanChuaDev/Bezza-Dash"><img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/map.jpg" width="80%" alt="Bezza Dash screenshot" /></a>
+
+<sub>🚗 Bezza Dash — running on a Galaxy Tab in the car · 装在车里的平板上<br/>🚧 Still optimizing, may have bugs · 还在优化中，可能还有 bug</sub>
+
+</div>
+
 ## `> GITHUB_METRICS`
 
 <div align="center">
