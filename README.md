@@ -20,14 +20,12 @@
 ## `> WHOAMI`
 
 ```text
-┌──────────────────────────────────────────┐
-│  USER      : AlanChuaDev                 │
-│  IDENTITY  : Developer / Creator         │
-│  MISSION   : Build useful digital tools  │
-│  BASE      : Malaysia                    │
-│  STATUS    : Always learning             │
-│  ACCESS    : Welcome to my world         │
-└──────────────────────────────────────────┘
+  USER      : AlanChuaDev
+  IDENTITY  : Developer / Creator
+  MISSION   : Build useful digital tools
+  BASE      : Malaysia
+  STATUS    : Always learning
+  ACCESS    : Welcome to my world
 ```
 
 ## `> TECH_STACK`
@@ -56,13 +54,11 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AlanChuaDev&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8A2BE2&text_color=E6F1FF&rank_icon=github" alt="GitHub stats" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlanChuaDev&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6F1FF" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlanChuaDev&exclude_repo=NetMirror&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E6F1FF" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=AlanChuaDev&hide_border=true&background=050816&ring=00F5FF&fire=8A2BE2&currStreakLabel=00F5FF&sideLabels=E6F1FF&dates=8A9BB8" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=AlanChuaDev&hide_border=true&background=050816&ring=00F5FF&fire=8A2BE2&currStreakLabel=00F5FF&sideLabels=E6F1FF&dates=8A9BB8&currStreakNum=00F5FF&sideNums=E6F1FF&stroke=8A2BE2" alt="GitHub streak" />
 
 </div>
 
