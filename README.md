@@ -50,16 +50,24 @@
 
 > More projects loading... ⏳
 
+## `> SHOWCASE`
+
+<details open>
+<summary><b>🚗 Bezza Dash</b> — Android car dashboard · 车机仪表盘 <sub>(click to fold · 点击收起)</sub></summary>
+
+<br/>
+
 <div align="center">
 
-<a href="https://github.com/AlanChuaDev/Bezza-Dash"><img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/map.jpg" width="80%" alt="Bezza Dash screenshot" /></a>
+<a href="https://github.com/AlanChuaDev/Bezza-Dash"><img src="assets/bezza-dash.gif" width="80%" alt="Bezza Dash screenshots slideshow" /></a>
 
-<a href="https://github.com/AlanChuaDev/Bezza-Dash"><img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/home.jpg" width="40%" alt="home" /> <img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/control.jpg" width="40%" alt="control" /> <br/>
-<img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/gauges.jpg" width="40%" alt="gauges" /> <img src="https://raw.githubusercontent.com/AlanChuaDev/Bezza-Dash/main/docs/screenshots/settings.jpg" width="40%" alt="settings" /></a>
-
-<sub>🚗 Bezza Dash — running on a Galaxy Tab in the car · 装在车里的平板上<br/>🚧 Still optimizing, may have bugs · 还在优化中，可能还有 bug</sub>
+<sub>Running on a Galaxy Tab in the car · 装在车里的平板上<br/>🚧 Still optimizing, may have bugs · 还在优化中，可能还有 bug</sub>
 
 </div>
+
+</details>
+
+<!-- Add more projects here: copy the <details> block above. 以后加新项目：复制上面的 <details> 区块 -->
 
 ## `> GITHUB_METRICS`
 
