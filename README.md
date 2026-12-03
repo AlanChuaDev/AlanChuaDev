@@ -24,6 +24,7 @@
 │  USER      : AlanChuaDev                 │
 │  IDENTITY  : Developer / Creator         │
 │  MISSION   : Build useful digital tools  │
+│  BASE      : Malaysia                    │
 │  STATUS    : Always learning             │
 │  ACCESS    : Welcome to my world         │
 └──────────────────────────────────────────┘
@@ -33,24 +34,23 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=github,git,markdown,vscode,androidstudio,kotlin,java,python,js&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,js,html,css,git,github&theme=dark" alt="Tech stack icons" />
 
 </div>
-
-*Tech icons are a starting point. Keep only the tools and languages you actually use.*
 
 ## `> PROJECT_DATABASE`
 
 <div align="center">
 
-| PROJECT | DESCRIPTION |
-|:---|:---|
-| `PROJECT_01` | My app development journey |
-| `PROJECT_02` | More experiments coming soon |
+| PROJECT | DESCRIPTION | STATUS |
+|:---|:---|:---:|
+| [**Bezza-Dash**](https://github.com/AlanChuaDev/Bezza-Dash) | Android car dashboard for my 2017 Perodua Bezza — navigation, toll & police alerts, voice commands, music, OBD.<br/>车机仪表盘：导航、收费站和警察提醒、语音控制、音乐、OBD | ![](https://img.shields.io/badge/-OPTIMIZING-FFB703?style=flat-square) |
+| [**Dashcam-app**](https://github.com/AlanChuaDev/Dashcam-app) | Unofficial Android app for Xiaomi Mijia Dash Cam 1S.<br/>小米行车记录仪 1S 第三方 App | ![](https://img.shields.io/badge/-ACTIVE-39FF14?style=flat-square) |
+| [**Star-Plaza**](https://github.com/AlanChuaDev/Star-Plaza) | Social game — meet friends, sing karaoke and play mini games.<br/>社交交友游戏：唱歌、玩小游戏 | ![](https://img.shields.io/badge/-IN%20DEVELOPMENT-8A2BE2?style=flat-square) |
 
 </div>
 
-> Replace these placeholders with your actual app names, repository links, screenshots and download links.
+> More projects loading... ⏳
 
 ## `> GITHUB_METRICS`
 
